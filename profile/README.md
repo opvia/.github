@@ -10,6 +10,7 @@
 
 | Resource | What It Provides | Direct Link |
 |---|---|---|
+| **GxP & FDA Agent Skills (`SKILL.md`)** | 5 MIT-licensed Agent Skills for FDA Form 483 readiness, QMSR / ISO 13485 gap audits, OOS investigations, CSA validation & supplier enforcement screening | [`opvia/gxp-agent-skills`](https://github.com/opvia/gxp-agent-skills) |
 | **Remote GxP MCP Server** | Free, zero-auth Streamable HTTP MCP server (`https://seal.run/api/mcp`) + stdio bridge + OpenAPI 3.1 (`https://seal.run/openapi.json`) | [`opvia/seal-gxp-mcp`](https://github.com/opvia/seal-gxp-mcp) · [Official MCP Registry (`io.github.opvia/seal-gxp`)](https://glama.ai/mcp/connectors/io.github.opvia/seal-gxp) |
 | **FDA & GxP Open Datasets (CC0)** | Clean CSV & JSON exports of 447 Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, 15,036 openFDA recalls, Top 200 recalling firms, 100 503B sites, 116 regulatory clauses & 125 GxP glossary terms | [`opvia/fda-gxp-datasets`](https://github.com/opvia/fda-gxp-datasets) |
 | **2026 State of FDA GxP Enforcement Report** | Primary-source annual benchmark synthesizing five official FDA.gov & openFDA datasets | [seal.run/tools/fda-enforcement-report-2026](https://seal.run/tools/fda-enforcement-report-2026) |
