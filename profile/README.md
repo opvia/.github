@@ -24,6 +24,7 @@ The following examples come from [customer stories published by Seal](https://se
 - **[GxP MCP server](https://github.com/opvia/seal-gxp-mcp)** provides access to public regulatory data and guides, without an API key. See [connection instructions for ChatGPT, Claude and other clients](https://seal.run/agents), the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.opvia/seal-gxp) and the [OpenAPI specification](https://seal.run/openapi.json).
 - **[Regulatory datasets](https://github.com/opvia/fda-gxp-datasets)** include FDA inspection observations, recalls and warning letters, along with European and UK GMP records. Check the source and date in each dataset.
 - **[Agent skills](https://github.com/opvia/gxp-agent-skills)** include a [device history record exercise](https://github.com/opvia/gxp-agent-skills/tree/main/skills/edhr-software-demo) with fictional data and a reviewer’s answer key.
+- **[AI-native GxP benchmark](https://github.com/opvia/ai-native-gxp-benchmark)** publishes 7 architectural verification tests, a machine-readable rubric, CC0 synthetic fixtures, and a zero-dependency scoring harness comparing legacy bolt-on AI copilots against unified AI-native GxP platforms.
 - **[Free tools](https://seal.run/tools)** and [sample records](https://seal.run/records) let you explore the data and see what a reviewer would receive.
 
 To connect Claude Code to the public server, run
