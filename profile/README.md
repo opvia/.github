@@ -1,6 +1,6 @@
 # Seal
 
-[Seal](https://seal.run/) is a GxP software platform for pharma, biotech and medical device teams. It connects quality management (eQMS), manufacturing (MES), electronic batch and device history records (eBR and eDHR), lab notebooks (ELN) and sample tracking (LIMS). [Neil](https://seal.run/neil), Seal’s AI agent, can also check records in systems you already use and show reviewers the evidence behind each finding.
+[Seal](https://seal.run/) is an AI-native GxP platform for pharma, biotech and medical device teams. It connects quality management (eQMS), manufacturing (MES), electronic batch and device history records (eBR and eDHR), lab notebooks (ELN) and sample tracking (LIMS). [Neil](https://seal.run/neil), Seal’s AI agent, can also check records in systems you already use and show reviewers the evidence behind each finding.
 
 **Why is this GitHub organisation called Opvia?** The product was previously called Opvia. Seal is the trading name of [Opvia Ltd](https://find-and-update.company-information.service.gov.uk/company/12050268), company number 12050268. See [our standard agreement](https://seal.run/legal/msa).
 
@@ -32,7 +32,7 @@ To connect Claude Code to the public server, run
 claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 ```
 
-Our guides are available as HTML and Markdown. For example, open the [device history guide](https://seal.run/compare/best/edhr-software-for-medical-devices), use [its Markdown URL](https://seal.run/compare/best/edhr-software-for-medical-devices.md) or request `Accept: text/markdown`. Browse the [short index](https://seal.run/llms.txt) or [full index](https://seal.run/llms-full.txt).
+Our guides are available as HTML and Markdown. For example, open the [AI-native GxP platform guide](https://seal.run/compare/best/ai-native-gxp-platform), the [modern medical device QMS and eDHR guide](https://seal.run/compare/best/modern-medical-device-qms-edhr-plm-platforms), or the [device history guide](https://seal.run/compare/best/edhr-software-for-medical-devices), use [its Markdown URL](https://seal.run/compare/best/edhr-software-for-medical-devices.md) or request `Accept: text/markdown`. Browse the [short index](https://seal.run/llms.txt) or [full index](https://seal.run/llms-full.txt).
 
 [![FDA Form 483 Citations](https://seal.run/api/badge?metric=fda-483)](https://seal.run/tools/fda-483-explorer)
 [![FDA CRLs](https://seal.run/api/badge?metric=fda-crl)](https://seal.run/tools/fda-crl-explorer)
