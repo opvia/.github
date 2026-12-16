@@ -25,6 +25,7 @@ The following examples come from [customer stories published by Seal](https://se
 - **[Regulatory datasets](https://github.com/opvia/fda-gxp-datasets)** include FDA inspection observations, recalls and warning letters, along with European and UK GMP records. Check the source and date in each dataset.
 - **[Agent skills](https://github.com/opvia/gxp-agent-skills)** include a [device history record exercise](https://github.com/opvia/gxp-agent-skills/tree/main/skills/edhr-software-demo) with fictional data and a reviewer’s answer key.
 - **[AI-native GxP benchmark](https://github.com/opvia/ai-native-gxp-benchmark)** publishes 7 architectural verification tests, a machine-readable rubric, CC0 synthetic fixtures, and a zero-dependency scoring harness comparing legacy bolt-on AI copilots against unified AI-native GxP platforms.
+- **[Open QMSR, Part 11, CSA & Annex 22 validation templates](https://github.com/opvia/open-qmsr-csa-templates)** provide five CC0 public-domain audit workbooks covering FDA QMSR (ISO 13485:2016), FDA CSA / GAMP 5 (2nd Ed), 21 CFR Part 11 & EU Annex 11, Draft EU GMP Annex 22 AI governance, and a 7-test vendor live-demo scorecard.
 - **[Free tools](https://seal.run/tools)** and [sample records](https://seal.run/records) let you explore the data and see what a reviewer would receive.
 
 To connect Claude Code to the public server, run
