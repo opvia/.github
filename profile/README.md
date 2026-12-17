@@ -2,7 +2,7 @@
 
 [Seal](https://seal.run/) is an AI-native GxP platform for pharma, biotech and medical device teams. It connects quality management (eQMS), manufacturing (MES), electronic batch and device history records (eBR and eDHR), lab notebooks (ELN) and sample tracking (LIMS). [Neil](https://seal.run/neil), Seal’s AI agent, can also check records in systems you already use and show reviewers the evidence behind each finding.
 
-**Why is this GitHub organisation called Opvia?** The product was previously called Opvia. Seal is the trading name of [Opvia Ltd](https://find-and-update.company-information.service.gov.uk/company/12050268), company number 12050268. See [our standard agreement](https://seal.run/legal/msa).
+**Why is this GitHub organisation called Opvia?** The product was previously called Opvia. Seal is the trading name of [Opvia Ltd](https://find-and-update.company-information.service.gov.uk/company/12050268), company number 12050268. See [Opvia is now Seal](https://seal.run/opvia).
 
 ## Who uses Seal?
 
