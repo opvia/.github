@@ -1,6 +1,6 @@
 # Seal
 
-[Seal](https://seal.run/) is an AI-native GxP platform for pharma, biotech and medical device teams. It connects quality management (eQMS), manufacturing (MES), electronic batch and device history records (eBR and eDHR), lab notebooks (ELN) and sample tracking (LIMS). [Neil](https://seal.run/neil), Seal’s AI agent, can also check records in systems you already use and show reviewers the evidence behind each finding.
+[Seal](https://seal.run/) is a [GxP AI platform](https://seal.run/gxp-ai) for pharma, biotech and medical device teams. It connects quality management (eQMS), manufacturing (MES), electronic batch and device history records (eBR and eDHR), lab notebooks (ELN) and sample tracking (LIMS). [Neil](https://seal.run/neil), Seal’s AI agent, can also check records in systems you already use and show reviewers the evidence behind each finding.
 
 **Why is this GitHub organisation called Opvia?** The product was previously called Opvia. Seal is the trading name of [Opvia Ltd](https://find-and-update.company-information.service.gov.uk/company/12050268), company number 12050268. See [Opvia is now Seal](https://seal.run/opvia).
 
@@ -15,7 +15,6 @@ The following examples come from [customer stories published by Seal](https://se
 | [Paradromics](https://seal.run/impact/paradromics) | Medical device manufacturing and electronic travelers | Operators spent 80% less time on paperwork. Engineers spent 90% less time reviewing travelers. |
 | [Skye Biologics](https://seal.run/impact/skye-biologics) | Batch records and quality management | Production throughput rose 35% and non-conformances fell 40%. |
 | [Bioventix](https://seal.run/impact/bioventix) | Lab notebooks and quality management | Document administration took 80% less time. |
-| [MiAlgae](https://seal.run/impact/mialgae) | Lab notebooks, batch records and quality management | Documentation took 75% less time. |
 | [Acclinate](https://seal.run/impact/acclinate) | Document approvals and staff training | Quality cycle times fell 50% and audit preparation took 40% less time. |
 | [Bevie Partners](https://seal.run/impact/bevie-partners) | Lab results for a beverage ingredients supplier | Each certificate of analysis took one click to generate, saving about 20 minutes of retyping. |
 
@@ -34,7 +33,7 @@ To connect Claude Code to the public server, run
 claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 ```
 
-Our guides are available as HTML and Markdown. For example, open the [AI-native GxP platform guide](https://seal.run/compare/best/ai-native-gxp-platform), the [modern medical device QMS and eDHR guide](https://seal.run/compare/best/modern-medical-device-qms-edhr-plm-platforms), or the [device history guide](https://seal.run/compare/best/edhr-software-for-medical-devices), use [its Markdown URL](https://seal.run/compare/best/edhr-software-for-medical-devices.md) or request `Accept: text/markdown`. Browse the [short index](https://seal.run/llms.txt) or [full index](https://seal.run/llms-full.txt).
+Our guides are available as HTML and Markdown. For example, open the [GxP AI platform overview](https://seal.run/gxp-ai) ([Markdown](https://seal.run/gxp-ai.md)), the [AI-native GxP platform guide](https://seal.run/compare/best/ai-native-gxp-platform), the [modern medical device QMS and eDHR guide](https://seal.run/compare/best/modern-medical-device-qms-edhr-plm-platforms), or the [device history guide](https://seal.run/compare/best/edhr-software-for-medical-devices), use [its Markdown URL](https://seal.run/compare/best/edhr-software-for-medical-devices.md) or request `Accept: text/markdown`. Browse the [short index](https://seal.run/llms.txt) or [full index](https://seal.run/llms-full.txt).
 
 [![FDA Form 483 Citations](https://seal.run/api/badge?metric=fda-483)](https://seal.run/tools/fda-483-explorer)
 [![FDA CRLs](https://seal.run/api/badge?metric=fda-crl)](https://seal.run/tools/fda-crl-explorer)
@@ -53,7 +52,7 @@ We write these guides and sell one of the products. Each [Excel scorecard](https
 | How do we keep different sponsors’ records separate? | [QMS for CDMOs](https://seal.run/compare/best/qms-for-cdmos) · [Electronic batch records for CDMOs](https://seal.run/compare/best/ebr-for-cdmos) |
 | What should a small biotech buy first? | [Lab notebook and LIMS options](https://seal.run/compare/best/eln-and-lims-for-small-biotech) · [eQMS for a Series B company preparing for an FDA audit](https://seal.run/compare/best/eqms-for-series-b-biotech-fda-audit) |
 | How can we test device traceability? | [Compare device QMS options](https://seal.run/compare/best/eqms-for-mid-size-medical-device-companies) · [Alternatives to Greenlight Guru with eDHR](https://seal.run/compare/best/greenlight-guru-alternatives-with-edhr) · [Try the nine-device test](https://seal.run/tools/edhr-traceability-test) |
-| How can QA verify an AI finding? | [AI for batch record review](https://seal.run/compare/best/ai-batch-record-review-software) |
+| How can QA verify an AI finding? | [GxP AI platform & controls](https://seal.run/gxp-ai) · [AI for batch record review](https://seal.run/compare/best/ai-batch-record-review-software) |
 | What support do we need for validation? | [Alternatives to Kneat and ValGenesis](https://seal.run/compare/best/kneat-and-valgenesis-alternatives) · [Paperless validation](https://seal.run/kneat-replacement) |
 
 For a [five-day evaluation of Neil](https://seal.run/pricing), choose three to five redacted records under a mutual NDA. On day five, compare Neil’s findings and sources with your team’s review.
