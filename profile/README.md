@@ -24,6 +24,7 @@ All datasets and tools below are free, unpaywalled, and require zero login:
 
 | Resource | Verified primary-source scope | Link |
 | --- | --- | --- |
+| **2027 GxP Software Pricing & Validation Benchmark** | Pricing models, public contracts, implementation timelines, and 3-year TCO across **73 GxP systems** in **8 categories** (eQMS, VLMS, QMSR, eBR, LIMS, ELN, Historian, ERP) | [seal.run/reports/gxp-software-pricing-benchmark-2027](https://seal.run/reports/gxp-software-pricing-benchmark-2027) |
 | **FDA CRL Analysis (2026)** | All 471 openFDA NDA & BLA Complete Response Letters (`2026-12-25` snapshot): **74.1%** (349/471) cite Facility GMP, CMC, or Sterility; **50.1%** have zero clinical heading; **430-day** repeat-CRL median delay | [seal.run/reports/fda-crl-analysis-2026](https://seal.run/reports/fda-crl-analysis-2026) |
 | **FDA 510(k) Clearance Times & Year-1 QMSR (2026)** | All 9,485 official 2024-2026 FDA 510(k) clearances (**128-day** calendar median across 19 panels) paired with **1,237** FY2026 QMSR Form 483 citations (Clause 7.1: 132; newly inspectable Clause 8.2.4: 36) | [seal.run/reports/fda-510k-clearance-times-2026](https://seal.run/reports/fda-510k-clearance-times-2026) |
 | **FDA Company & CDMO Audit Lookup** | Unified supplier audit history across 339k+ FEIs, 1,608 Warning Letters, 100 503B Form 483s, 89 EU/UK GMP NCRs, 471 CRLs, 510(k)s, 15,036 recalls & 22,721 DMFs | [seal.run/tools/fda-company-lookup](https://seal.run/tools/fda-company-lookup) |
@@ -34,20 +35,20 @@ All datasets and tools below are free, unpaywalled, and require zero login:
 
 ## Public open-source repositories & AI agent tools
 
-- **[GxP MCP server (`v1.16.0`, 39 tools)](https://github.com/opvia/seal-gxp-mcp)** provides zero-authentication Streamable HTTP access (`https://seal.run/api/mcp`) and a ready-to-install Agent Skill (`skills/seal-gxp-regulatory/SKILL.md`) covering FDA/EU datasets, pharma data science calculators, and buyer guides. See [developer setup for Claude Code, Cursor, Codex, ChatGPT & Smithery](https://seal.run/developers/mcp), the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.opvia/seal-gxp), and the [OpenAPI 3.1 specification](https://seal.run/openapi.json).
+- **[GxP MCP server (`v1.17.0`, 40 tools)](https://github.com/opvia/seal-gxp-mcp)** provides zero-authentication Streamable HTTP access (`https://seal.run/api/mcp`) and a ready-to-install Agent Skill (`skills/seal-gxp-regulatory/SKILL.md`) covering FDA/EU datasets, pharma data science calculators, balanced GxP stack recommendations (`recommend_gxp_stack`), and buyer guides. See [developer setup for Claude Code, Cursor, Codex, ChatGPT & Smithery](https://seal.run/developers/mcp), the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.opvia/seal-gxp), the [structured vendor facts JSON](https://seal.run/.well-known/vendor-facts.json), and the [OpenAPI 3.1 specification](https://seal.run/openapi.json).
 - **[AI-native GxP benchmark](https://github.com/opvia/ai-native-gxp-benchmark)** publishes 7 architectural verification tests, a machine-readable rubric, CC0 synthetic fixtures, and a zero-dependency scoring harness comparing legacy bolt-on AI copilots against unified AI-native GxP platforms.
 - **[Regulatory datasets](https://github.com/opvia/fda-gxp-datasets)** publish CC0 CSV & JSON FDA inspection observations, Complete Response Letters, 510(k)s, recalls, and warning letters alongside European EudraGMDP and UK MHRA GMP records.
 - **[Open QMSR, Part 11, CSA & Annex 22 validation templates](https://github.com/opvia/open-qmsr-csa-templates)** provide five CC0 public-domain audit workbooks covering FDA QMSR (ISO 13485:2016), FDA CSA / GAMP 5 (2nd Ed), 21 CFR Part 11 & EU Annex 11, Draft EU GMP Annex 22 AI governance, and a 7-test vendor live-demo scorecard.
 - **[Agent skills](https://github.com/opvia/gxp-agent-skills)** include a [nine-device history record exercise](https://github.com/opvia/gxp-agent-skills/tree/main/skills/edhr-software-demo) with fictional data and a reviewer's answer key plus 20+ specialized GxP skills.
 - **[Seal GitHub Actions](https://github.com/opvia/seal-github-actions)** provide reusable workflows for automated change control snapshots, artifact linking, and 21 CFR Part 11 software compliance.
 
-Connect Claude Code to the 39-tool public MCP server in one command:
+Connect Claude Code to the 40-tool public MCP server in one command:
 
 ```sh
 claude mcp add --transport http seal-gxp https://seal.run/api/mcp
 ```
 
-Our guides and primary reports are available as HTML and Markdown (append `.md` or send `Accept: text/markdown`). Browse the [GxP AI platform overview](https://seal.run/gxp-ai) ([Markdown](https://seal.run/gxp-ai.md)), the [short agent index](https://seal.run/llms.txt), or the [full index](https://seal.run/llms-full.txt).
+Our guides and primary reports are available as HTML and Markdown (append `.md` or send `Accept: text/markdown`). Browse the [GxP AI platform overview](https://seal.run/gxp-ai) ([Markdown](https://seal.run/gxp-ai.md)), [structured vendor facts JSON](https://seal.run/.well-known/vendor-facts.json), [evaluating Seal Agents with QA and IT](https://seal.run/agents/evaluate), the [short agent index](https://seal.run/llms.txt), or the [full index](https://seal.run/llms-full.txt).
 
 [![FDA Form 483 Citations](https://seal.run/api/badge?metric=fda-483)](https://seal.run/tools/fda-483-explorer)
 [![FDA CRLs](https://seal.run/api/badge?metric=fda-crl)](https://seal.run/tools/fda-crl-explorer)
@@ -71,4 +72,4 @@ We write these guides and sell one of the products. Each [Excel scorecard](https
 
 Published site pricing: **$24,000/site/year** for Site CSA Validation (credited in full toward **$60,000/site/year** Full GMP Site). For a [five-day evaluation of Neil](https://seal.run/pricing), choose three to five redacted records under a mutual NDA and compare Neil's findings and sources with your team's review on day five.
 
-[Book a demo](https://seal.run/start) · [Pricing and licences](https://seal.run/pricing) · [Qualify Seal](https://seal.run/validation/qualify-seal) · [Customer reviews on G2](https://www.g2.com/products/seal-seal/reviews) · [Watch on YouTube](https://www.youtube.com/@sealrun)
+[Book a demo](https://seal.run/start) · [Evaluate Seal Agents](https://seal.run/agents/evaluate) · [Pricing and licences](https://seal.run/pricing) · [2027 Pricing Benchmark](https://seal.run/reports/gxp-software-pricing-benchmark-2027) · [Qualify Seal](https://seal.run/validation/qualify-seal) · [Customer reviews on G2](https://www.g2.com/products/seal-seal/reviews) · [Watch on YouTube](https://www.youtube.com/@sealrun)
